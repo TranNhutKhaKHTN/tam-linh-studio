@@ -1,0 +1,402 @@
+{
+ "title": "Chim lạ bay vào nhà",
+ "ep": 35,
+ "hue": 225,
+ "thumb": {
+  "title": [
+   "CHIM LẠ",
+   "*VÀO NHÀ"
+  ],
+  "badge": "LÀNH HAY DỮ?",
+  "badgeY": 620,
+  "scene": 0
+ },
+ "no_break": [
+  "chim lạ",
+  "bay vào nhà",
+  "ông bà",
+  "tin hay không",
+  "có điềm",
+  "chim én",
+  "làm tổ",
+  "chim cú",
+  "con quạ",
+  "người thân",
+  "báo tin",
+  "mở cửa",
+  "nén nhang",
+  "điềm lành",
+  "điềm dữ",
+  "bay đi"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "text": "Bạn thấy chim lạ bay vào nhà, ông bà bảo là có điềm.",
+   "pause": 0.15
+  },
+  {
+   "id": "hook2",
+   "text": "Nhưng lành hay dữ, phải nhìn đúng con chim.",
+   "pause": 0.5
+  },
+  {
+   "id": "name",
+   "text": "Dân gian tin, chim là sứ giả giữa cõi trời và cõi người.",
+   "pause": 0.4
+  },
+  {
+   "id": "why",
+   "text": "Nó bay vào nhà ai, là mang tin đến cho nhà ấy.",
+   "pause": 0.4
+  },
+  {
+   "id": "good",
+   "text": "Chim én vào làm tổ, là điềm lành, nhà sắp có lộc.",
+   "pause": 0.25
+  },
+  {
+   "id": "good2",
+   "text": "Chim sẻ, chim khách bay vào, là sắp có khách quý hay tin vui.",
+   "pause": 0.4
+  },
+  {
+   "id": "bad",
+   "text": "Nhưng chim cú, con quạ bay vào giữa đêm, ông bà lại rất lo.",
+   "pause": 0.25
+  },
+  {
+   "id": "bad2",
+   "text": "Vì người xưa tin, chúng đến để báo tin tang.",
+   "pause": 0.5
+  },
+  {
+   "id": "soul",
+   "text": "Còn có lời đồn, chim lạ đậu mãi không đi, là người thân đã khuất về thăm.",
+   "pause": 0.4
+  },
+  {
+   "id": "fix",
+   "text": "Ông bà dặn, đừng đánh, đừng bắt nhốt con chim.",
+   "pause": 0.25
+  },
+  {
+   "id": "fix2",
+   "text": "Hãy mở hết cửa, để nó tự bay đi, rồi thắp một nén nhang.",
+   "pause": 0.4
+  },
+  {
+   "id": "end",
+   "text": "Dù tin hay không, lần sau chim lạ vào nhà, cứ mở cửa, để nó tự bay ra.",
+   "pause": 0.3
+  }
+ ],
+ "shake": [
+  "cue:bay vào nhà|hook+0.8",
+  "cue:chim cú|bad+0.6"
+ ],
+ "sfx": [
+  [
+   "cue:sứ giả|name+1.4",
+   "ting",
+   0.3
+  ],
+  [
+   "cue:chim cú|bad+0.6",
+   "boom",
+   0.4
+  ],
+  [
+   "cue:tin tang|bad2+1.6",
+   "drum",
+   0.4
+  ]
+ ],
+ "scenes": [
+  {
+   "at": "hook",
+   "bg": "room",
+   "title": [
+    "CHIM LẠ",
+    "*VÀO NHÀ"
+   ],
+   "items": [
+    {
+     "t": "homedoor",
+     "door": 0.6
+    },
+    {
+     "t": "bird",
+     "kind": "crow",
+     "flying": true,
+     "x": 150,
+     "y": 860,
+     "s": 1.3,
+     "to": [
+      560,
+      760
+     ]
+    },
+    {
+     "t": "kid",
+     "x": 820,
+     "y": 1340,
+     "s": 1.3
+    },
+    {
+     "t": "tag",
+     "text": "LÀNH HAY DỮ?",
+     "at": "cue:đúng con chim|hook2+1.4",
+     "y": 620,
+     "color": "red",
+     "size": 90
+    }
+   ]
+  },
+  {
+   "at": "name",
+   "bg": "sky",
+   "title": [
+    "SỨ GIẢ",
+    "*HAI CÕI"
+   ],
+   "items": [
+    {
+     "t": "moonbig",
+     "x": 540,
+     "y": 860,
+     "s": 0.9
+    },
+    {
+     "t": "bird",
+     "kind": "sparrow",
+     "flying": true,
+     "x": 250,
+     "y": 900,
+     "s": 1.8,
+     "to": [
+      780,
+      800
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "MANG TIN ĐẾN",
+     "at": "cue:mang tin|why+1.6",
+     "y": 1260,
+     "color": "gold",
+     "size": 62
+    }
+   ]
+  },
+  {
+   "at": "good",
+   "bg": "village",
+   "warm": 1,
+   "title": [
+    "ĐIỀM",
+    "*LÀNH"
+   ],
+   "items": [
+    {
+     "t": "house",
+     "x": 540,
+     "y": 1340,
+     "s": 1.3
+    },
+    {
+     "t": "bird",
+     "kind": "swallow",
+     "x": 470,
+     "y": 720,
+     "s": 1.4
+    },
+    {
+     "t": "bird",
+     "kind": "sparrow",
+     "x": 700,
+     "y": 735,
+     "s": 1.3,
+     "at": "good2"
+    },
+    {
+     "t": "tag",
+     "text": "ÉN LÀM TỔ: CÓ LỘC",
+     "at": "cue:có lộc|good+2.4",
+     "y": 500,
+     "color": "gold",
+     "size": 62
+    },
+    {
+     "t": "tag",
+     "text": "SẺ, CHIM KHÁCH: TIN VUI",
+     "at": "cue:khách quý|good2+2.4",
+     "y": 1300,
+     "color": "gold",
+     "size": 56
+    }
+   ]
+  },
+  {
+   "at": "bad",
+   "bg": "forest",
+   "red": 0.22,
+   "title": [
+    "ĐIỀM",
+    "*DỮ"
+   ],
+   "items": [
+    {
+     "t": "bird",
+     "kind": "owl",
+     "x": 360,
+     "y": 1000,
+     "s": 2
+    },
+    {
+     "t": "bird",
+     "kind": "crow",
+     "x": 730,
+     "y": 900,
+     "s": 1.7,
+     "at": "bad+1"
+    },
+    {
+     "t": "tag",
+     "text": "CÚ, QUẠ: BÁO TANG",
+     "at": "cue:tin tang|bad2+1.6",
+     "y": 1260,
+     "color": "red",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "at": "soul",
+   "bg": "room",
+   "title": [
+    "NGƯỜI THÂN",
+    "*VỀ THĂM"
+   ],
+   "items": [
+    {
+     "t": "altar",
+     "x": 540,
+     "y": 1100,
+     "s": 0.85
+    },
+    {
+     "t": "ghost",
+     "x": 850,
+     "y": 1000,
+     "s": 1.1,
+     "at": "cue:về thăm|soul+3"
+    },
+    {
+     "t": "bird",
+     "kind": "crow",
+     "x": 520,
+     "y": 620,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "at": "fix",
+   "bg": "room",
+   "title": [
+    "ÔNG BÀ",
+    "*DẶN RẰNG"
+   ],
+   "items": [
+    {
+     "t": "oldwoman",
+     "x": 850,
+     "y": 1340,
+     "flip": true
+    },
+    {
+     "t": "gate",
+     "x": 360,
+     "y": 1050,
+     "s": 0.9,
+     "color": "warm",
+     "anim": {
+      "open": [
+       "fix2",
+       "fix2+1.2",
+       0.1,
+       1
+      ]
+     }
+    },
+    {
+     "t": "badge",
+     "icon": "x",
+     "cross": true,
+     "color": "red",
+     "label": "KHÔNG ĐÁNH",
+     "x": 200,
+     "y": 640,
+     "at": "cue:đừng đánh|fix+1"
+    },
+    {
+     "t": "badge",
+     "icon": "incense",
+     "label": "MỞ CỬA, THẮP NHANG",
+     "x": 780,
+     "y": 640,
+     "at": "cue:mở hết cửa|fix2+0.4"
+    }
+   ]
+  },
+  {
+   "at": "end",
+   "bg": "village",
+   "warm": 1,
+   "title": [
+    "DÙ TIN",
+    "*HAY KHÔNG"
+   ],
+   "items": [
+    {
+     "t": "house",
+     "x": 540,
+     "y": 1340,
+     "s": 1.2
+    },
+    {
+     "t": "bird",
+     "kind": "crow",
+     "flying": true,
+     "x": 540,
+     "y": 900,
+     "s": 1.2,
+     "to": [
+      950,
+      620
+     ]
+    },
+    {
+     "t": "incense",
+     "x": 250,
+     "y": 1340
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Chim Lạ Bay Vào Nhà Là Điềm Gì? Lành Hay Dữ | Tâm Linh Dân Gian #ChimLa #TamLinh #YTShorts",
+  "description": "Chim lạ bay vào nhà, ông bà bảo là có điềm. Nhưng lành hay dữ, phải nhìn đúng con chim…\n\n📚 Series \"Chuyện tâm linh dân gian\"\n\n#tamlinh #kiengky #chimla #dangian #shorts",
+  "hashtags": "#tamlinh #kiengky #chimla #dangian #shorts",
+  "tags": [
+   "chim lạ bay vào nhà",
+   "chim bay vào nhà là điềm gì",
+   "điềm báo dân gian",
+   "tâm linh dân gian",
+   "kiêng kị",
+   "én làm tổ trong nhà"
+  ],
+  "fb_description": "Chim lạ bay vào nhà, lành hay dữ? 🐦 Ông bà bảo phải nhìn đúng con chim.\n\n📚 Series \"Chuyện tâm linh dân gian\"\n💬 Nhà bạn đã từng gặp chưa?\n\n#tamlinh #kiengky #chimla"
+ }
+}

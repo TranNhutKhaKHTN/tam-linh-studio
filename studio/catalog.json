@@ -1,0 +1,4276 @@
+{
+ "colors": {
+  "cream": "#efe8dc",
+  "red": "#e0141e",
+  "gold": "#ffd27a",
+  "warm": "#ffb347",
+  "spirit": "#9fd0ff",
+  "white": "#ffffff",
+  "black": "#03050a",
+  "purple": "#7f6fd0",
+  "green": "#8fdc8f",
+  "brown": "#6a5640"
+ },
+ "bg": {
+  "village": "làng đêm: mái nhà, cây, cửa sổ vàng",
+  "forest": "rừng đêm",
+  "room": "trong nhà tối, cửa sổ trăng",
+  "field": "cánh đồng đêm",
+  "sky": "chỉ có trời"
+ },
+ "sfx": [
+  "pop",
+  "ting",
+  "whoosh",
+  "boom",
+  "drum",
+  "wind",
+  "knock",
+  "drip",
+  "keng",
+  "twang",
+  "whistle",
+  "crash",
+  "gallop"
+ ],
+ "groups": {
+  "nguoi": "Người",
+  "ma": "Ma & tà khí",
+  "vat": "Con vật",
+  "tho": "Thờ cúng & tang",
+  "do": "Đồ vật",
+  "the": "Cơ thể",
+  "canh": "Cảnh vật",
+  "chu": "Chữ & hiệu ứng"
+ },
+ "items": [
+  {
+   "t": "person",
+   "group": "nguoi",
+   "name": "Người (bóng đen)",
+   "desc": "người lớn đứng, chân ở y",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "color": {
+     "type": "color",
+     "desc": "đổi màu áo, vd red"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "kid",
+   "group": "nguoi",
+   "name": "Trẻ con",
+   "desc": "bóng đứa trẻ",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {
+    "s": 1.3
+   }
+  },
+  {
+   "t": "oldwoman",
+   "group": "nguoi",
+   "name": "Bà cụ chống gậy",
+   "desc": "ông bà dặn dò; flip để quay sang trái",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "woman",
+   "group": "nguoi",
+   "name": "Cô gái tóc dài",
+   "desc": "tóc xõa; drip=1 tóc ướt nhỏ giọt",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "drip": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 1.2,
+    "drip": 1
+   }
+  },
+  {
+   "t": "pointkid",
+   "group": "nguoi",
+   "name": "Trẻ chỉ tay lên",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 400
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.3
+   }
+  },
+  {
+   "t": "lyingkid",
+   "group": "nguoi",
+   "name": "Người nằm",
+   "desc": "nằm ngửa trên chõng, chỉ tay lên trời",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1290
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.3
+   }
+  },
+  {
+   "t": "family",
+   "group": "nguoi",
+   "name": "Cả nhà",
+   "desc": "3 người quây quần, quầng ấm",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "mourners",
+   "group": "nguoi",
+   "name": "Người đi viếng",
+   "desc": "4 bóng người đứng hàng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "walker",
+   "group": "nguoi",
+   "name": "Người mộng du",
+   "desc": "đi giơ tay; walk 1 = đang bước, startle = giật tỉnh",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "walk": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "startle": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "baby",
+   "group": "nguoi",
+   "name": "Em bé",
+   "desc": "em bé cận cảnh, gốc ở giữa thân",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1100
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "mood": {
+     "type": "enum",
+     "values": [
+      "laugh",
+      "stare",
+      "cry",
+      "sleep"
+     ],
+     "default": "stare",
+     "desc": ""
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "ghost",
+   "group": "ma",
+   "name": "Ma trắng mờ",
+   "desc": "hồn ma, lơ lửng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.4
+   }
+  },
+  {
+   "t": "wisps",
+   "group": "ma",
+   "name": "Vong đen mắt đỏ",
+   "desc": "nhiều bóng đen mắt đỏ lơ lửng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "count": {
+     "type": "number",
+     "min": 1,
+     "max": 4,
+     "anim": false,
+     "desc": "",
+     "default": 3
+    }
+   },
+   "sample": {
+    "s": 0.9
+   }
+  },
+  {
+   "t": "possessed",
+   "group": "ma",
+   "name": "Người bị nhập",
+   "desc": "bóng run bần bật, mắt đỏ",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.2
+   }
+  },
+  {
+   "t": "squatter",
+   "group": "ma",
+   "name": "Bóng ngồi đè",
+   "desc": "con quỷ ngồi xổm (bóng đè)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1000
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "cornershadow",
+   "group": "ma",
+   "name": "Bóng nấp góc",
+   "desc": "bóng đen đứng ở góc",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 880
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "imp",
+   "group": "ma",
+   "name": "Ma xó",
+   "desc": "sinh vật nhỏ nấp xó nhà, peek 0→1 ló ra",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "peek": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "soul",
+   "group": "ma",
+   "name": "Hồn vía",
+   "desc": "đốm hồn sáng hình người",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "willo",
+   "group": "ma",
+   "name": "Ma trơi",
+   "desc": "đốm lửa xanh",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.5
+   }
+  },
+  {
+   "t": "palehand",
+   "group": "ma",
+   "name": "Tay ma",
+   "desc": "bàn tay trắng vươn lên, gốc ở cổ tay",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1300
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "rot": {
+     "type": "number",
+     "min": -180,
+     "max": 180,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "beam",
+   "group": "ma",
+   "name": "Luồng trăng kéo tà khí",
+   "desc": "từ (x,y) rọi xuống (toX,toY)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 650
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "toX": {
+     "type": "number",
+     "min": 0,
+     "max": 1080,
+     "anim": false,
+     "desc": "",
+     "default": 540
+    },
+    "toY": {
+     "type": "number",
+     "min": 0,
+     "max": 1900,
+     "anim": false,
+     "desc": "",
+     "default": 1300
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "mist",
+   "group": "ma",
+   "name": "Âm khí bốc lên",
+   "desc": "sương màu bốc từ mặt đất",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "swirl",
+   "group": "ma",
+   "name": "Vòng xoáy đỏ",
+   "desc": "chóng mặt / đau",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "bird",
+   "group": "vat",
+   "name": "Chim",
+   "desc": "én/sẻ (lành), cú/quạ (dữ)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 640
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "kind": {
+     "type": "enum",
+     "values": [
+      "swallow",
+      "sparrow",
+      "owl",
+      "crow"
+     ],
+     "default": "crow",
+     "desc": ""
+    },
+    "flying": {
+     "type": "bool",
+     "desc": "vỗ cánh"
+    }
+   },
+   "sample": {
+    "s": 1.3
+   }
+  },
+  {
+   "t": "cat",
+   "group": "vat",
+   "name": "Mèo",
+   "desc": "bristle 1 = dựng lông nhìn chằm chằm; calm 1 = nằm yên",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1300
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "bristle": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "calm": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "watchdog",
+   "group": "vat",
+   "name": "Chó canh",
+   "desc": "chó đứng, back = lùi, bark = sủa",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1300
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "back": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "bark": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "howldog",
+   "group": "vat",
+   "name": "Chó tru",
+   "desc": "howl 1 = ngửa cổ tru; eye = mắt sáng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1300
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "howl": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "eye": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "wolf": {
+     "type": "bool",
+     "desc": "sói"
+    },
+    "sad": {
+     "type": "bool",
+     "desc": "buồn"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "butterfly",
+   "group": "vat",
+   "name": "Bướm đen",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "slow": {
+     "type": "bool",
+     "desc": "đập cánh chậm"
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "gecko",
+   "group": "vat",
+   "name": "Tắc kè",
+   "desc": "call 1 = đang kêu",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "call": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "rot": {
+     "type": "number",
+     "min": -180,
+     "max": 180,
+     "anim": false,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "altar",
+   "group": "tho",
+   "name": "Bàn thờ cúng",
+   "desc": "ảnh thờ, nến, mâm cỗ; burnt 1 = nhang đã tàn",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 980
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "burnt": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": false,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 0.8
+   }
+  },
+  {
+   "t": "incense",
+   "group": "tho",
+   "name": "Bát nhang",
+   "desc": "3 nén có khói; stub 1 = đã tàn",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "stub": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": false,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 1.6
+   }
+  },
+  {
+   "t": "incensebowl",
+   "group": "tho",
+   "name": "Bát hương cận cảnh",
+   "desc": "3 nén dài ngắn khác nhau (len1..3 0–1), curl = tàn cong",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "len1": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "len2": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "len3": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "curl": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "candle",
+   "group": "tho",
+   "name": "Cây nến",
+   "desc": "bloom = nở hoa đèn, flick chập chờn, sparks tia lửa, dim tối đi; y = chân nến",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1300
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "bloom": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "flick": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "sparks": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "dim": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "oillamp",
+   "group": "tho",
+   "name": "Đèn dầu",
+   "desc": "oil = dầu còn, flame = ngọn lửa (>1 bùng sáng)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "oil": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flame": {
+     "type": "number",
+     "min": 0,
+     "max": 2,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "flame",
+   "group": "tho",
+   "name": "Ngọn lửa",
+   "desc": "lửa dương khí; size đổi độ lớn",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 880
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "size": {
+     "type": "number",
+     "min": 0,
+     "max": 3,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "funeral",
+   "group": "tho",
+   "name": "Đám tang",
+   "desc": "linh cữu, ảnh thờ, cờ trắng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1230
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 0.9
+   }
+  },
+  {
+   "t": "graves",
+   "group": "tho",
+   "name": "Ba nấm mộ",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1290
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "grave",
+   "group": "tho",
+   "name": "Một ngôi mộ",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1290
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "mirror",
+   "group": "do",
+   "name": "Gương",
+   "desc": "crack = nứt, ghost = bóng ma trong gương",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 880
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "crack": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "ghost": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "warp": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "wrap": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "flash": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "wallclock",
+   "group": "do",
+   "name": "Đồng hồ quả lắc",
+   "desc": "stopped 1 = đứng kim",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 750
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "stopped": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "nightclock",
+   "group": "do",
+   "name": "Đồng hồ nửa đêm",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 700
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "knife",
+   "group": "do",
+   "name": "Dao",
+   "desc": "glow sáng, wrap = bọc vải",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1180
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 2
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "wrap": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "scissors",
+   "group": "do",
+   "name": "Kéo",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1180
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 2
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "pot",
+   "group": "do",
+   "name": "Nồi niêu",
+   "desc": "jig = rung lục cục, lid = bật nắp",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 2
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "jig": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "lid": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "ricebin",
+   "group": "do",
+   "name": "Thùng gạo",
+   "desc": "level 0–1; scrape = vét đáy",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1250
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "level": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0.7
+    },
+    "scrape": {
+     "type": "bool",
+     "desc": ""
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "pour",
+   "group": "do",
+   "name": "Đổ gạo",
+   "desc": "hạt rơi từ y xuống",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 600
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "length": {
+     "type": "number",
+     "min": 50,
+     "max": 900,
+     "anim": false,
+     "desc": "",
+     "default": 300
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "coinman",
+   "group": "do",
+   "name": "Đồng xu chạy",
+   "desc": "tiền bỏ đi",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1150
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "coin",
+   "group": "do",
+   "name": "Đồng xu",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "board",
+   "group": "do",
+   "name": "Bàn cầu cơ",
+   "desc": "bảng chữ + đồng xu + ngón tay",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 950
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 0.9
+   }
+  },
+  {
+   "t": "soupbowl",
+   "group": "do",
+   "name": "Bát canh bốc khói",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1150
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 2
+   }
+  },
+  {
+   "t": "eye",
+   "group": "the",
+   "name": "Con mắt",
+   "desc": "lid 0 = mở to, 1 = nhắm; fibers tia đỏ",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "lid": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    },
+    "fibers": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {
+    "s": 1.5
+   }
+  },
+  {
+   "t": "ear",
+   "group": "the",
+   "name": "Cái tai",
+   "desc": "heat 1 = đỏ nóng; flip = tai trái",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 850
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "heat": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {
+    "s": 1.5
+   }
+  },
+  {
+   "t": "palm",
+   "group": "the",
+   "name": "Bàn tay",
+   "desc": "itch = ngứa, glow sáng, fist = nắm",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 950
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "glow": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "fist": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "itch": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {
+    "s": 1.3
+   }
+  },
+  {
+   "t": "arm",
+   "group": "the",
+   "name": "Cánh tay vết bầm",
+   "desc": "bruise độ đậm, pulse nhức",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "bruise": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "pulse": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "feet",
+   "group": "the",
+   "name": "Đôi bàn chân",
+   "desc": "cold 1 = âm khí ngấm lên",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1150
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "cold": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "hand",
+   "group": "the",
+   "name": "Tay trẻ bốc đồ",
+   "desc": "tay thò từ mép trái tới x",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 430
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 950
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "sneeze",
+   "group": "the",
+   "name": "Hắt hơi",
+   "desc": "giọt bắn ra lúc 'at'",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "house",
+   "group": "canh",
+   "name": "Ngôi nhà",
+   "desc": "cửa sổ vàng; dark 1 = tắt đèn",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "dark": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "gate",
+   "group": "canh",
+   "name": "Cánh cửa mở",
+   "desc": "open 0–1, ánh sáng lạnh lọt ra",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1000
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "open": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0.5
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "homedoor",
+   "group": "canh",
+   "name": "Cửa nhà có đèn",
+   "desc": "door 0–1 mở, lamp đèn",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "door": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "lamp": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "altarroom",
+   "group": "canh",
+   "name": "Gian thờ",
+   "desc": "phòng có bàn thờ, door 0–1 cửa mở",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "door": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "bedroom",
+   "group": "canh",
+   "name": "Phòng ngủ (bóng đè)",
+   "desc": "người nằm giường; eyes mở mắt, struggle vùng vẫy, finger cử động ngón",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "eyes": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "struggle": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "finger": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "fallroom",
+   "group": "canh",
+   "name": "Phòng ngủ (giật mình)",
+   "desc": "jolt giật bắn, eyes mở mắt",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "jolt": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    },
+    "eyes": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "banyan",
+   "group": "canh",
+   "name": "Cây đa",
+   "desc": "gốc đa đầu làng, rễ buông",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "river",
+   "group": "canh",
+   "name": "Bến sông",
+   "desc": "nước + bờ đêm",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -500,
+     "max": 500,
+     "anim": true,
+     "desc": "dịch ngang",
+     "default": 0
+    },
+    "y": {
+     "type": "number",
+     "min": -600,
+     "max": 600,
+     "anim": true,
+     "desc": "dịch dọc",
+     "default": 0
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "areca",
+   "group": "canh",
+   "name": "Cây cau",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 900
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "banana",
+   "group": "canh",
+   "name": "Bụi chuối",
+   "desc": "tattered 1 = lá rách phần phật",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "tattered": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": false,
+     "desc": "",
+     "default": 0
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "bamboo",
+   "group": "canh",
+   "name": "Bụi tre",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "leaves",
+   "group": "canh",
+   "name": "Gió lốc cuốn lá",
+   "desc": "cột lá xoáy tại x",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "moonbig",
+   "group": "canh",
+   "name": "Trăng to",
+   "desc": "trăng có cây đa chú Cuội",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 780
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 0.8
+   }
+  },
+  {
+   "t": "stars",
+   "group": "canh",
+   "name": "Trời đầy sao",
+   "desc": "",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "countstars",
+   "group": "canh",
+   "name": "Đếm sao",
+   "desc": "số hiện dần trên sao",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1340
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "starlines",
+   "group": "canh",
+   "name": "Sao nối người",
+   "desc": "mỗi sao một số mệnh",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1330
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "redstar",
+   "group": "canh",
+   "name": "Sao chiếu mệnh",
+   "desc": "sao đỏ nhấp nháy",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 820
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.6
+   }
+  },
+  {
+   "t": "tag",
+   "group": "chu",
+   "name": "Chữ nhấn",
+   "desc": "chữ Anton hiện lên; \\n xuống dòng",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 700
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "text": {
+     "type": "string",
+     "desc": "nội dung",
+     "required": true
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    },
+    "size": {
+     "type": "number",
+     "min": 36,
+     "max": 120,
+     "anim": false,
+     "desc": "",
+     "default": 62
+    }
+   },
+   "sample": {
+    "text": "ÂM KHÍ NẶNG",
+    "color": "red",
+    "y": 700
+   }
+  },
+  {
+   "t": "badge",
+   "group": "chu",
+   "name": "Huy hiệu tròn",
+   "desc": "biểu tượng + nhãn (lời dặn)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 950
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "icon": {
+     "type": "enum",
+     "values": [
+      "sandal",
+      "dryer",
+      "thorn",
+      "snake",
+      "shirt",
+      "eye",
+      "heart",
+      "rice",
+      "incense",
+      "tree",
+      "x"
+     ],
+     "default": "eye",
+     "desc": ""
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    },
+    "label": {
+     "type": "string",
+     "desc": "chữ dưới, ≤ 16 ký tự",
+     "required": false
+    },
+    "cross": {
+     "type": "bool",
+     "desc": "gạch đỏ = đừng làm"
+    }
+   },
+   "sample": {
+    "label": "XỎ DÉP",
+    "icon": "sandal"
+   }
+  },
+  {
+   "t": "smoke",
+   "group": "chu",
+   "name": "Khói nhang",
+   "desc": "nhang nghi ngút",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 1200
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {
+    "s": 1.6
+   }
+  },
+  {
+   "t": "waves",
+   "group": "chu",
+   "name": "Sóng âm",
+   "desc": "tiếng vọng từ (x,y)",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    },
+    "color": {
+     "type": "color",
+     "desc": ""
+    },
+    "dir": {
+     "type": "number",
+     "min": -180,
+     "max": 180,
+     "anim": false,
+     "desc": "",
+     "default": -50
+    }
+   },
+   "sample": {}
+  },
+  {
+   "t": "soundcall",
+   "group": "chu",
+   "name": "Tiếng gọi",
+   "desc": "3 vòng âm thanh",
+   "params": {
+    "x": {
+     "type": "number",
+     "min": -100,
+     "max": 1180,
+     "anim": true,
+     "desc": "",
+     "default": 540
+    },
+    "y": {
+     "type": "number",
+     "min": -100,
+     "max": 1900,
+     "anim": true,
+     "desc": "",
+     "default": 800
+    },
+    "s": {
+     "type": "number",
+     "min": 0.2,
+     "max": 3,
+     "anim": true,
+     "desc": "tỉ lệ",
+     "default": 1
+    },
+    "o": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "anim": true,
+     "desc": "",
+     "default": 1
+    },
+    "flip": {
+     "type": "bool",
+     "desc": "lật ngang"
+    }
+   },
+   "sample": {}
+  }
+ ]
+}

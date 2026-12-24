@@ -1,0 +1,13 @@
+{
+ "_doc": "Hồ sơ series: giọng, nhạc, thư mục đăng. Studio đọc file này; thêm series mới = thêm 1 mục.",
+ "tam-linh": {
+  "name": "Tâm Linh Dân Gian",
+  "slugPrefix": "",
+  "voice": "21c5900a",
+  "tts": { "speed": 1.1, "num_step": 32, "takes": 1, "gap": 0.3, "lead": 0.1, "tail": 2.5 },
+  "persona": "người kể chuyện dân gian, gọi người xem là \"bạn\", dẫn lời \"ông bà\"; không xưng thầy, không khẳng định chắc chắn (dùng \"dân gian tin\", \"người xưa kể\")",
+  "music": { "file": "music/midnight-empty-village.mp3", "volume": 0.13 },
+  "upload": { "dir": "series-tam-linh", "seriesName": "Tâm Linh Dân Gian", "titleSuffix": "| Tâm Linh Dân Gian", "chungChung": "#TamLinh", "fbSeries": "📚 Series \"Chuyện tâm linh dân gian\"", "descFooter": "📚 Series \"Chuyện tâm linh dân gian\"", "thumbnail": false },
+  "plan": "plans/tam-linh.json"
+ }
+}

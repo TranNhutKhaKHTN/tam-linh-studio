@@ -1,0 +1,23 @@
+{
+  "name": "tam-linh-studio",
+  "private": true,
+  "type": "module",
+  "description": "Studio video series Tâm Linh: nội dung → kịch bản JSON → giọng VoiceStudio + phụ đề → video Remotion 9:16",
+  "scripts": {
+    "start": "python3 studio/server.py",
+    "remotion": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/fonts": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "_doc": "Cấu hình máy. Ghi đè riêng từng máy bằng studio/settings.local.json (không đưa lên git).",
+ "port": 3960,
+ "uploadRoot": "../motion-video/upload",
+ "motionOut": "../motion-video/out",
+ "seriesCheck": "../motion-video/tools/series_check.py",
+ "aiModel": "sonnet",
+ "voiceStudioDir": "../VoiceStudio"
+}

@@ -1,0 +1,13 @@
+node_modules/
+cache/
+out/
+projects/
+public/*
+!public/fonts/
+!public/sfx/
+!public/music/
+public/music/*.mp3
+studio/settings.local.json
+__pycache__/
+*.pyc
+.DS_Store
